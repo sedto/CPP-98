@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400" role="img" aria-label="Ten modules, one idea at a time">
+<title>Ten modules, one idea at a time</title>
+<defs><marker id="a475569" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/></marker><marker id="a15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#15803d"/></marker><marker id="a1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/></marker><marker id="ab45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b45309"/></marker><marker id="ab91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/></marker></defs>
+<rect width="1100" height="400" fill="#ffffff"/>
+<text x="550.0" y="32" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" xml:space="preserve">Ten modules, one idea at a time</text>
+<rect x="30" y="90" width="176" height="96" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="118.0" y="126.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP00</text>
+<text x="118.0" y="144.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">classes,</text>
+<text x="118.0" y="161.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">streams</text>
+<rect x="246" y="90" width="176" height="96" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="334.0" y="126.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP01</text>
+<text x="334.0" y="144.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">memory,</text>
+<text x="334.0" y="161.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">references</text>
+<rect x="462" y="90" width="176" height="96" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="550.0" y="126.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP02</text>
+<text x="550.0" y="144.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">canonical form,</text>
+<text x="550.0" y="161.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">operators</text>
+<rect x="678" y="90" width="176" height="96" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="766.0" y="134.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP03</text>
+<text x="766.0" y="152.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">inheritance</text>
+<rect x="894" y="90" width="176" height="96" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="982.0" y="126.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP04</text>
+<text x="982.0" y="144.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">polymorphism,</text>
+<text x="982.0" y="161.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">abstract classes</text>
+<rect x="894" y="250" width="176" height="96" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="982.0" y="294.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP05</text>
+<text x="982.0" y="312.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">exceptions</text>
+<rect x="678" y="250" width="176" height="96" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="766.0" y="294.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP06</text>
+<text x="766.0" y="312.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">the C++ casts</text>
+<rect x="462" y="250" width="176" height="96" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="550.0" y="294.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP07</text>
+<text x="550.0" y="312.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">templates</text>
+<rect x="246" y="250" width="176" height="96" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="334.0" y="277.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP08</text>
+<text x="334.0" y="295.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">containers,</text>
+<text x="334.0" y="312.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">iterators,</text>
+<text x="334.0" y="329.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">algorithms</text>
+<rect x="30" y="250" width="176" height="96" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="118.0" y="286.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" xml:space="preserve">CPP09</text>
+<text x="118.0" y="304.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">the STL on</text>
+<text x="118.0" y="321.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">real problems</text>
+<path d="M 206 138 L 244 138" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 422 138 L 460 138" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 638 138 L 676 138" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 854 138 L 892 138" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 982 186 L 982 248" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 894 298 L 856 298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 678 298 L 640 298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 462 298 L 424 298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<path d="M 246 298 L 208 298" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a475569)"/>
+<rect x="180" y="370" width="14" height="14" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="202" y="382" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">the basics</text>
+<rect x="360" y="370" width="14" height="14" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="382" y="382" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">object-oriented design</text>
+<rect x="590" y="370" width="14" height="14" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="612" y="382" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">generic programming</text>
+<rect x="790" y="370" width="14" height="14" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="812" y="382" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111827" xml:space="preserve">putting it to work</text>
+</svg>
